@@ -1,4 +1,4 @@
-.github/workflows/ios-build.yml
+github/workflows/ios-build.yml
 name: Build iOS
 
 on:
